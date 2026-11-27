@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Join a Rage.io party</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  .join { text-align: center; padding: 32px 18px; }
+  .code { font-size: 54px; letter-spacing: 10px; font-weight: 800; margin: 12px 0 6px; }
+  .btn { display: inline-block; margin: 10px 6px; padding: 16px 26px; border-radius: 14px; font-weight: 700; text-decoration: none; }
+  .open { background: #2fbf71; color: #fff; font-size: 22px; }
+  .store { background: #222; color: #fff; }
+  .hint { opacity: .75; margin-top: 18px; }
+</style>
+</head>
+<body>
+<main class="join">
+  <h1 id="title">You're invited to smash!</h1>
+  <p>Party code</p>
+  <div class="code" id="code">-----</div>
+  <a class="btn open" id="open" href="#">OPEN RAGE.IO</a>
+  <p class="hint">No game yet? Get it, then type the code under PLAY WITH FRIENDS.</p>
+  <a class="btn store" href="https://play.google.com/store/apps/details?id=com.phamquangninh1998.rageio">Google Play</a>
+  <a class="btn store" href="https://apps.apple.com/app/id6838099196">App Store</a>
+</main>
+<script>
+  var q = new URLSearchParams(location.search);
+  var code = (q.get('c') || '').toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 5);
+  var name = (q.get('n') || '').slice(0, 14);
+  document.getElementById('code').textContent = code || '-----';
+  if (name) document.getElementById('title').textContent = name + ' invites you to smash!';
+  var link = 'rageio://join/' + code + (name ? '?n=' + encodeURIComponent(name) : '');
+  document.getElementById('open').href = link;
+  if (code.length === 5) setTimeout(function () { location.href = link; }, 300);
+</script>
+</body>
+</html>
