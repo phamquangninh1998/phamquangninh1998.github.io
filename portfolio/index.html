@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LingTing Studio · Game Portfolio</title>
+<meta name="description" content="LingTing Studio is an independent mobile game studio. 10 casual 3D games for Android and iOS.">
+<meta property="og:title" content="LingTing Studio · Game Portfolio">
+<meta property="og:description" content="10 casual 3D mobile games for Android and iOS.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://phamquangninh1998.github.io/portfolio/">
+<meta property="og:image" content="https://phamquangninh1998.github.io/portfolio/icons/spacecraft.png">
+<link rel="icon" href="icons/spacecraft.png">
+<style>
+:root{--bg:#0d1330;--bg2:#151d45;--card:#ffffff;--ink:#1b2140;--muted:#5d6584;--line:#e4e7f2;--accent:#ff8a3d;--accent2:#5b7cff;--soft:#f4f6fc}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--soft);line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header.hero{background:radial-gradient(circle at 85% 10%,#2c3a8c 0,transparent 45%),radial-gradient(circle at 10% 90%,#3a1f6e 0,transparent 40%),var(--bg);color:#fff;padding:56px 0 64px}
+.brand{display:flex;align-items:center;gap:14px;margin-bottom:28px}
+.logo{width:48px;height:48px;border-radius:14px;background:linear-gradient(135deg,var(--accent),#ffb15c);display:grid;place-items:center;font-weight:800;font-size:20px;color:#2a1300;letter-spacing:-.5px}
+.brand span{font-weight:700;font-size:18px;letter-spacing:.2px}
+h1{font-size:clamp(30px,6vw,50px);line-height:1.1;letter-spacing:-1px;max-width:760px}
+h1 em{font-style:normal;color:var(--accent)}
+.lead{margin-top:16px;font-size:clamp(16px,2.4vw,19px);color:#c9cff0;max-width:680px}
+.stats{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:12px 18px;min-width:120px}
+.stat b{display:block;font-size:24px;line-height:1.1}
+.stat small{color:#b8bfe6;font-size:13px}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:600;font-size:15px;border-radius:999px;padding:11px 20px}
+.btn.primary{background:var(--accent);color:#2a1300}
+.btn.ghost{border:1px solid rgba(255,255,255,.35);color:#fff}
+section{padding:48px 0}
+h2{font-size:26px;letter-spacing:-.4px}
+.sub{color:var(--muted);margin-top:6px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 14px;font-size:14px;cursor:pointer;color:var(--ink);font-family:inherit}
+.chip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px;margin-top:24px}
+.game{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:14px;box-shadow:0 1px 2px rgba(20,30,80,.04)}
+.top{display:flex;gap:14px;align-items:center}
+.top img{width:76px;height:76px;border-radius:18px;flex:none;background:var(--soft);border:1px solid var(--line)}
+.game h3{font-size:18px;line-height:1.25}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.tag{font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;background:#eef1ff;color:#3446b8}
+.tag.series{background:#fff1e6;color:#b4520f}
+.game p{color:var(--muted);font-size:15px;flex:1}
+.stores{display:flex;flex-wrap:wrap;gap:8px}
+.store{display:inline-flex;align-items:center;gap:7px;text-decoration:none;font-size:14px;font-weight:600;border-radius:12px;padding:9px 13px;background:var(--ink);color:#fff}
+.store.ios{background:#fff;color:var(--ink);border:1px solid var(--ink)}
+.store.soon{background:var(--soft);color:var(--muted);border:1px dashed #c6cbe0;font-weight:500;cursor:default}
+.store svg{width:16px;height:16px;flex:none}
+.about{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:22px}
+.box{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px}
+.box h4{font-size:16px;margin-bottom:6px}
+.box p{color:var(--muted);font-size:15px}
+footer{background:var(--bg);color:#c9cff0;padding:40px 0;margin-top:20px}
+footer h2{color:#fff}
+footer a{color:#fff}
+.contact{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.fine{margin-top:28px;font-size:13px;color:#8d95c2}
+@media (max-width:520px){.grid{grid-template-columns:1fr}header.hero{padding:40px 0 48px}section{padding:36px 0}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="brand"><div class="logo">LT</div><span>LingTing Studio</span></div>
+    <h1>Casual 3D games that are <em>easy to pick up</em> and fun to come back to.</h1>
+    <p class="lead">LingTing Studio is an independent mobile game studio. We design, build and publish our own games for Android and iOS, from the first idea to live updates.</p>
+    <div class="stats">
+      <div class="stat"><b>10</b><small>games released</small></div>
+      <div class="stat"><b>2</b><small>platforms: Android &amp; iOS</small></div>
+      <div class="stat"><b>6</b><small>Cat Hero titles</small></div>
+    </div>
+    <div class="cta">
+      <a class="btn primary" href="#games">See the games</a>
+      <a class="btn ghost" href="https://play.google.com/store/apps/developer?id=LingTing+Studio" target="_blank" rel="noopener">Studio on Google Play</a>
+      <a class="btn ghost" href="mailto:phamquangninh1998@gmail.com">Contact</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="games">
+  <div class="wrap">
+    <h2>Our games</h2>
+    <p class="sub">Every game is made in-house: design, 3D art, code, sound and store launch.</p>
+    <div class="filters" role="group" aria-label="Filter by genre">
+      <button class="chip on" data-f="all">All</button>
+      <button class="chip" data-f="cathero">Cat Hero series</button>
+      <button class="chip" data-f="Arcade">Arcade</button>
+      <button class="chip" data-f="Action">Action</button>
+      <button class="chip" data-f="Strategy">Strategy</button>
+      <button class="chip" data-f="Puzzle">Puzzle</button>
+      <button class="chip" data-f="Sports">Sports</button>
+      <button class="chip" data-f="Casual">Casual</button>
+    </div>
+    <div class="grid" id="grid">
+<article class="game" data-g="Arcade cathero"><div class="top"><img src="icons/spacecraft.png" alt="Cat Hero Spacecraft icon" width="76" height="76" loading="lazy"><div><h3>Cat Hero Spacecraft</h3><div class="tags"><span class="tag series">Cat Hero</span><span class="tag">Arcade</span></div></div></div><p>Fly the cat's spaceship, stop the cute monster invasion and save 100 planets!</p><div class="stores"><a class="store" href="https://play.google.com/store/apps/details?id=com.cathero.spacecraft" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 2.5v19l10-9.5L4 2.5zm11.3 10.7 2.6 2.5-11 6.2 8.4-8.7zm0-2.4L6.9 2.1l11 6.2-2.6 2.5zm3.9-1.7 2.8 1.6c.8.5.8 1.6 0 2.1l-2.8 1.6-2.8-2.7 2.8-2.6z"/></svg>Google Play</a><a class="store ios" href="https://apps.apple.com/app/id6823501502" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 5c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg>App Store</a></div></article>
+<article class="game" data-g="Arcade cathero"><div class="top"><img src="icons/invaders.png" alt="Cat Hero Invaders Universe icon" width="76" height="76" loading="lazy"><div><h3>Cat Hero Invaders Universe</h3><div class="tags"><span class="tag series">Cat Hero</span><span class="tag">Arcade</span></div></div></div><p>Pilot the cat-shaped flying saucer, tear apart layers of the planet's crust and blow up its energy core!</p><div class="stores"><a class="store" href="https://play.google.com/store/apps/details?id=com.cathero.invaders" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 2.5v19l10-9.5L4 2.5zm11.3 10.7 2.6 2.5-11 6.2 8.4-8.7zm0-2.4L6.9 2.1l11 6.2-2.6 2.5zm3.9-1.7 2.8 1.6c.8.5.8 1.6 0 2.1l-2.8 1.6-2.8-2.7 2.8-2.6z"/></svg>Google Play</a></div></article>
+<article class="game" data-g="Strategy cathero"><div class="top"><img src="icons/animalsoldiers.png" alt="Cat Hero Animal Soldiers icon" width="76" height="76" loading="lazy"><div><h3>Cat Hero Animal Soldiers</h3><div class="tags"><span class="tag series">Cat Hero</span><span class="tag">Strategy</span></div></div></div><p>Call in your ship to drop off your feline army, smash the monster planet and defeat the boss!</p><div class="stores"><a class="store" href="https://play.google.com/store/apps/details?id=com.cathero.animalsoldiers" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 2.5v19l10-9.5L4 2.5zm11.3 10.7 2.6 2.5-11 6.2 8.4-8.7zm0-2.4L6.9 2.1l11 6.2-2.6 2.5zm3.9-1.7 2.8 1.6c.8.5.8 1.6 0 2.1l-2.8 1.6-2.8-2.7 2.8-2.6z"/></svg>Google Play</a><a class="store ios" href="https://apps.apple.com/app/id6833914311" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 5c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg>App Store</a></div></article>
+<article class="game" data-g="Action cathero"><div class="top"><img src="icons/soloplay.png" alt="Cat Hero Solo Play icon" width="76" height="76" loading="lazy"><div><h3>Cat Hero Solo Play</h3><div class="tags"><span class="tag series">Cat Hero</span><span class="tag">Action</span></div></div></div><p>A cat warrior drops onto monster planets and cleans them up, street by street!</p><div class="stores"><a class="store" href="https://play.google.com/store/apps/details?id=com.cathero.soloplay" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 2.5v19l10-9.5L4 2.5zm11.3 10.7 2.6 2.5-11 6.2 8.4-8.7zm0-2.4L6.9 2.1l11 6.2-2.6 2.5zm3.9-1.7 2.8 1.6c.8.5.8 1.6 0 2.1l-2.8 1.6-2.8-2.7 2.8-2.6z"/></svg>Google Play</a></div></article>
+<article class="game" data-g="Action Casual cathero"><div class="top"><img src="icons/toyplanets.jpg" alt="Cat Hero Toy Planets icon" width="76" height="76" loading="lazy"><div><h3>Cat Hero Toy Planets</h3><div class="tags"><span class="tag series">Cat Hero</span><span class="tag">Action</span><span class="tag">Casual</span></div></div></div><p>Giant toy planets, from a donut to a Rubik cube: shoot them apart plate by plate and reach the glowing core.</p><div class="stores"><span class="store soon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 2.5v19l10-9.5L4 2.5zm11.3 10.7 2.6 2.5-11 6.2 8.4-8.7zm0-2.4L6.9 2.1l11 6.2-2.6 2.5zm3.9-1.7 2.8 1.6c.8.5.8 1.6 0 2.1l-2.8 1.6-2.8-2.7 2.8-2.6z"/></svg>Google Play: coming soon</span><a class="store ios" href="https://apps.apple.com/app/id6836693427" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 5c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg>App Store</a></div></article>
+<article class="game" data-g="Puzzle Casual cathero"><div class="top"><img src="icons/island.jpg" alt="Cat Hero Island icon" width="76" height="76" loading="lazy"><div><h3>Cat Hero Island</h3><div class="tags"><span class="tag series">Cat Hero</span><span class="tag">Puzzle</span><span class="tag">Casual</span></div></div></div><p>Merge parts and snacks, feed the rescued cat crew and turn an old garage into a cozy spaceship workshop.</p><div class="stores"><span class="store soon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 2.5v19l10-9.5L4 2.5zm11.3 10.7 2.6 2.5-11 6.2 8.4-8.7zm0-2.4L6.9 2.1l11 6.2-2.6 2.5zm3.9-1.7 2.8 1.6c.8.5.8 1.6 0 2.1l-2.8 1.6-2.8-2.7 2.8-2.6z"/></svg>Google Play: coming soon</span><a class="store ios" href="https://apps.apple.com/app/id6836797394" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 5c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg>App Store</a></div></article>
+<article class="game" data-g="Action Casual"><div class="top"><img src="icons/rageio.jpg" alt="Rage.io: Smash Everything icon" width="76" height="76" loading="lazy"><div><h3>Rage.io: Smash Everything</h3><div class="tags"><span class="tag">Action</span><span class="tag">Casual</span></div></div></div><p>Kick in the door and wreck every room in sight before the police arrive. Every smash pays out coins.</p><div class="stores"><span class="store soon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 2.5v19l10-9.5L4 2.5zm11.3 10.7 2.6 2.5-11 6.2 8.4-8.7zm0-2.4L6.9 2.1l11 6.2-2.6 2.5zm3.9-1.7 2.8 1.6c.8.5.8 1.6 0 2.1l-2.8 1.6-2.8-2.7 2.8-2.6z"/></svg>Google Play: coming soon</span><a class="store ios" href="https://apps.apple.com/app/id6838099196" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 5c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg>App Store</a></div></article>
+<article class="game" data-g="Sports"><div class="top"><img src="icons/sports100.png" alt="100 Sports: Run Race icon" width="76" height="76" loading="lazy"><div><h3>100 Sports: Run Race</h3><div class="tags"><span class="tag">Sports</span></div></div></div><p>A one-of-a-kind runner: 25 sports in one race. Swim, surf, ride, fly and climb!</p><div class="stores"><a class="store" href="https://play.google.com/store/apps/developer?id=LingTing+Studio" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 2.5v19l10-9.5L4 2.5zm11.3 10.7 2.6 2.5-11 6.2 8.4-8.7zm0-2.4L6.9 2.1l11 6.2-2.6 2.5zm3.9-1.7 2.8 1.6c.8.5.8 1.6 0 2.1l-2.8 1.6-2.8-2.7 2.8-2.6z"/></svg>Google Play</a><a class="store ios" href="https://apps.apple.com/app/id6826155720" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 5c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg>App Store</a></div></article>
+<article class="game" data-g="Puzzle"><div class="top"><img src="icons/paperroll.png" alt="Paper Roll: Lazy Cat icon" width="76" height="76" loading="lazy"><div><h3>Paper Roll: Lazy Cat</h3><div class="tags"><span class="tag">Puzzle</span></div></div></div><p>A sleepy cat, endless paper rolls and 10 silly puzzles. Unroll, snip, match!</p><div class="stores"><a class="store" href="https://play.google.com/store/apps/details?id=com.ninhpq.paperrolllazycat" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 2.5v19l10-9.5L4 2.5zm11.3 10.7 2.6 2.5-11 6.2 8.4-8.7zm0-2.4L6.9 2.1l11 6.2-2.6 2.5zm3.9-1.7 2.8 1.6c.8.5.8 1.6 0 2.1l-2.8 1.6-2.8-2.7 2.8-2.6z"/></svg>Google Play</a><a class="store ios" href="https://apps.apple.com/app/id6823507265" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 5c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg>App Store</a></div></article>
+<article class="game" data-g="Casual"><div class="top"><img src="icons/moefamily.jpg" alt="Moe Family: Only Up Climbing icon" width="76" height="76" loading="lazy"><div><h3>Moe Family: Only Up Climbing</h3><div class="tags"><span class="tag">Casual</span></div></div></div><p>Drag hands and feet to climb the city and save the baby from the naughty cat!</p><div class="stores"><a class="store" href="https://play.google.com/store/apps/details?id=com.LingTingStudio.MoeFamilyOnlyUp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 2.5v19l10-9.5L4 2.5zm11.3 10.7 2.6 2.5-11 6.2 8.4-8.7zm0-2.4L6.9 2.1l11 6.2-2.6 2.5zm3.9-1.7 2.8 1.6c.8.5.8 1.6 0 2.1l-2.8 1.6-2.8-2.7 2.8-2.6z"/></svg>Google Play</a><a class="store ios" href="https://apps.apple.com/app/id6811769122" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 5c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg>App Store</a></div></article>
+</div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <h2>What we do</h2>
+    <div class="about">
+      <div class="box"><h4>Game design</h4><p>Short sessions, clear goals and a gentle start for new players, with new features unlocked step by step.</p></div>
+      <div class="box"><h4>3D art and animation</h4><p>Bright, toy-like 3D worlds and characters, built and tuned to run smoothly on a wide range of phones.</p></div>
+      <div class="box"><h4>Development</h4><p>Unity games for Android and iOS with cloud save, leaderboards, in-app purchases and fair, optional rewarded ads.</p></div>
+      <div class="box"><h4>Publishing and live ops</h4><p>Store listings, promo videos, analytics and regular updates on Google Play and the App Store.</p></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <h2>Get in touch</h2>
+    <p style="margin-top:6px">Partnerships, publishing, feedback or support: we read every message.</p>
+    <div class="contact">
+      <a class="btn primary" href="mailto:phamquangninh1998@gmail.com">phamquangninh1998@gmail.com</a>
+      <a class="btn ghost" href="https://play.google.com/store/apps/developer?id=LingTing+Studio" target="_blank" rel="noopener">Google Play developer page</a>
+    </div>
+    <p class="fine">© 2026 LingTing Studio. Google Play is a trademark of Google LLC. App Store is a service mark of Apple Inc.</p>
+  </div>
+</footer>
+
+<script>
+var PLAY="https://play.google.com/store/apps/details?id=";
+var IOS="https://apps.apple.com/app/id";
+var games=[
+ {n:"Cat Hero Spacecraft",i:"spacecraft.png",g:["Arcade"],s:1,d:"Fly the cat's spaceship, stop the cute monster invasion and save 100 planets!",p:PLAY+"com.cathero.spacecraft",a:IOS+"6823501502"},
+ {n:"Cat Hero Invaders Universe",i:"invaders.png",g:["Arcade"],s:1,d:"Pilot the cat-shaped flying saucer, tear apart layers of the planet's crust and blow up its energy core!",p:PLAY+"com.cathero.invaders"},
+ {n:"Cat Hero Animal Soldiers",i:"animalsoldiers.png",g:["Strategy"],s:1,d:"Call in your ship to drop off your feline army, smash the monster planet and defeat the boss!",p:PLAY+"com.cathero.animalsoldiers",a:IOS+"6833914311"},
+ {n:"Cat Hero Solo Play",i:"soloplay.png",g:["Action"],s:1,d:"A cat warrior drops onto monster planets and cleans them up, street by street!",p:PLAY+"com.cathero.soloplay"},
+ {n:"Cat Hero Toy Planets",i:"toyplanets.jpg",g:["Action","Casual"],s:1,d:"Giant toy planets, from a donut to a Rubik cube: shoot them apart plate by plate and reach the glowing core.",a:IOS+"6836693427",soon:1},
+ {n:"Cat Hero Island",i:"island.jpg",g:["Puzzle","Casual"],s:1,d:"Merge parts and snacks, feed the rescued cat crew and turn an old garage into a cozy spaceship workshop.",a:IOS+"6836797394",soon:1},
+ {n:"Rage.io: Smash Everything",i:"rageio.jpg",g:["Action","Casual"],d:"Kick in the door and wreck every room in sight before the police arrive. Every smash pays out coins.",a:IOS+"6838099196",soon:1},
+ {n:"100 Sports: Run Race",i:"sports100.png",g:["Sports"],d:"A one-of-a-kind runner: 25 sports in one race. Swim, surf, ride, fly and climb!",p:"https://play.google.com/store/apps/developer?id=LingTing+Studio",a:IOS+"6826155720"},
+ {n:"Paper Roll: Lazy Cat",i:"paperroll.png",g:["Puzzle"],d:"A sleepy cat, endless paper rolls and 10 silly puzzles. Unroll, snip, match!",p:PLAY+"com.ninhpq.paperrolllazycat",a:IOS+"6823507265"},
+ {n:"Moe Family: Only Up Climbing",i:"moefamily.jpg",g:["Casual"],d:"Drag hands and feet to climb the city and save the baby from the naughty cat!",p:PLAY+"com.LingTingStudio.MoeFamilyOnlyUp",a:IOS+"6811769122"}
+];
+var gp='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 2.5v19l10-9.5L4 2.5zm11.3 10.7 2.6 2.5-11 6.2 8.4-8.7zm0-2.4L6.9 2.1l11 6.2-2.6 2.5zm3.9-1.7 2.8 1.6c.8.5.8 1.6 0 2.1l-2.8 1.6-2.8-2.7 2.8-2.6z"/></svg>';
+var ap='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 5c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg>';
+function esc(t){return t.replace(/&/g,"&amp;").replace(/</g,"&lt;")}
+function card(x){
+  var tags=(x.s?'<span class="tag series">Cat Hero</span>':'')+x.g.map(function(t){return '<span class="tag">'+t+'</span>'}).join("");
+  var st="";
+  if(x.p) st+='<a class="store" href="'+x.p+'" target="_blank" rel="noopener">'+gp+'Google Play</a>';
+  if(x.soon) st+='<span class="store soon">'+gp+'Google Play: coming soon</span>';
+  if(x.a) st+='<a class="store ios" href="'+x.a+'" target="_blank" rel="noopener">'+ap+'App Store</a>';
+  return '<article class="game" data-g="'+x.g.join(" ")+(x.s?' cathero':'')+'"><div class="top"><img src="icons/'+x.i+'" alt="'+esc(x.n)+' icon" width="76" height="76" loading="lazy"><div><h3>'+esc(x.n)+'</h3><div class="tags">'+tags+'</div></div></div><p>'+esc(x.d)+'</p><div class="stores">'+st+'</div></article>';
+}
+var grid=document.getElementById("grid");
+document.querySelectorAll(".chip").forEach(function(c){c.addEventListener("click",function(){
+  document.querySelectorAll(".chip").forEach(function(o){o.classList.remove("on")});c.classList.add("on");
+  var f=c.getAttribute("data-f");
+  grid.querySelectorAll(".game").forEach(function(g){g.style.display=(f==="all"||g.getAttribute("data-g").split(" ").indexOf(f)>=0)?"":"none"});
+})});
+</script>
+</body>
+</html>
