@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Help a friend dig | Dig and Build: Idle</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  .join { text-align: center; }
+  .code { font-size: 52px; letter-spacing: 10px; font-weight: 800; margin: 8px 0 4px; }
+  .btn { display: inline-block; margin: 8px 6px; padding: 15px 24px; border-radius: 14px; font-weight: 700; text-decoration: none; }
+  .open { background: var(--accent); color: #fff; font-size: 20px; }
+  .store { border: 1px solid var(--line); }
+</style>
+</head>
+<body>
+<main class="join">
+  <h1 id="title">Your crew is wanted in the pit!</h1>
+  <div class="card">
+    <p class="muted">Party code</p>
+    <div class="code" id="code">-----</div>
+    <a class="btn open" id="open" href="#">OPEN DIG AND BUILD</a>
+    <p class="muted">No game yet? Get it, then type the code under Friends.</p>
+    <a class="btn store" href="https://play.google.com/store/apps/details?id=com.phamquangninh1998.digandbuild">Google Play</a>
+    <a class="btn store" href="https://apps.apple.com/app/id6847070377">App Store</a>
+  </div>
+  <footer><a href="index.html">Dig and Build: Idle</a> &middot; <a href="privacy.html">Privacy Policy</a></footer>
+</main>
+<script>
+  var q = new URLSearchParams(location.search);
+  var code = (q.get('c') || '').toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 5);
+  var name = (q.get('n') || '').slice(0, 14);
+  document.getElementById('code').textContent = code || '-----';
+  if (name) document.getElementById('title').textContent = name + ' wants your crew in the pit!';
+  var link = 'digandbuild://join/' + code + (name ? '?n=' + encodeURIComponent(name) : '');
+  document.getElementById('open').href = link;
+  if (code.length === 5) setTimeout(function () { location.href = link; }, 300);
+</script>
+</body>
+</html>
